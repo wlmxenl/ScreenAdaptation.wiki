@@ -20,6 +20,6 @@ allprojects {
 // Step 2. Add the dependency
 dependencies {
     // 最小宽度 375dp
-    implementation 'com.github.wlmxenl:ScreenAdaptation:1.0.1'
+    implementation 'com.github.wlmxenl:ScreenAdaptation:1.1'
 }
 ```
